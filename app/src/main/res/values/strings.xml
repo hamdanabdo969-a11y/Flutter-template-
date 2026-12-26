@@ -1,0 +1,58 @@
+<resources>
+    <string name="app_name">قالب فلتر</string>
+    <string name="studio_tagline">استوديو قوالب Flutter و Dart الجاهزة لأي نظام</string>
+
+    <!-- Bottom Navigation -->
+    <string name="nav_builder">المُخصِّص</string>
+    <string name="nav_preview">المعاينة</string>
+    <string name="nav_code">الكود</string>
+    <string name="nav_guide">الدليل</string>
+
+    <!-- Actions -->
+    <string name="action_export_zip">تصدير مشروع ZIP</string>
+    <string name="action_copy_code">نسخ الكود</string>
+    <string name="action_copy_tree">نسخ الهيكل</string>
+    <string name="action_reset_defaults">إعادة الضبط</string>
+    <string name="action_copied_snackbar">تم النسخ إلى الحافظة</string>
+    <string name="action_export_error">تعذر تصدير الملف حالياً</string>
+    <string name="action_toggle_studio_theme">تبديل مظهر الاستوديو</string>
+
+    <!-- Builder Sections -->
+    <string name="section_presets">قوالب الأنظمة الجاهزة</string>
+    <string name="section_identity">هوية التطبيق والإعدادات الأساسية</string>
+    <string name="section_architecture">المعمارية وإدارة الحالة</string>
+    <string name="section_branding">الألوان والمظهر والاتجاه</string>
+    <string name="section_modules">الوحدات والشاشات المفعّلة</string>
+
+    <!-- Field Labels -->
+    <string name="label_app_name_ar">اسم التطبيق (عربي)</string>
+    <string name="label_app_name_en">اسم التطبيق (إنجليزي)</string>
+    <string name="label_package_name">اسم الحزمة (Dart package)</string>
+    <string name="label_api_base_url">رابط الخادم الأساسي (Base URL)</string>
+    <string name="label_architecture">النمط المعماري</string>
+    <string name="label_state_mgmt">إدارة الحالة</string>
+    <string name="label_routing">التوجيه (Routing)</string>
+    <string name="label_dark_mode_default">الوضع الداكن افتراضياً</string>
+    <string name="label_rtl_default">دعم العربية والاتجاه RTL</string>
+    <string name="label_material3">تفعيل Material 3</string>
+    <string name="label_brand_color">اللون الرئيسي للنظام</string>
+
+    <!-- Preview -->
+    <string name="preview_title">معاينة تفاعلية حية للقالب</string>
+    <string name="preview_subtitle">جرّب التنقل والنماذج والإضافة والتفاصيل كما ستظهر في تطبيق Flutter</string>
+    <string name="preview_fullscreen_enter">ملء الشاشة</string>
+    <string name="preview_fullscreen_exit">تصغير المعاينة</string>
+
+    <!-- Code Explorer -->
+    <string name="code_explorer_title">ملفات مشروع Flutter</string>
+    <string name="code_files_count">%1$d ملف جاهز للتشغيل</string>
+    <string name="code_lines_count">%1$d سطر</string>
+    <string name="code_search_hint">ابحث عن ملف أو مجلد…</string>
+
+    <!-- Guide -->
+    <string name="guide_title">دليل التخصيص والتطوير</string>
+    <string name="guide_subtitle">كيف تحوّل هذا القالب إلى أي نظام متكامل خلال دقائق</string>
+    <string name="guide_quick_start">خطوات التشغيل السريع</string>
+    <string name="guide_extend_title">إضافة وحدة جديدة للنظام</string>
+    <string name="guide_checklist_title">قائمة جاهزية الإنتاج</string>
+</resources>

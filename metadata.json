@@ -1,0 +1,6 @@
+{
+  "name": "قالب فلتر",
+  "description": "قالب واستوديو تفاعلي لمشاريع Flutter و Dart جاهز مع واجهات قابلة للتخصيص والتصدير لأي نظام",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
